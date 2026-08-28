@@ -195,7 +195,7 @@ services:
 ```
 `postgres`와 `redis`의 healthcheck로 컨테이너가 준비되었는지 확인하고 `healthy` 플래그를 설정한다. `server`는 이 플래그 기반으로 둘 다 `healthy`가 되어야 컨테이너가 시작된다.
 
-![docker compose up -d.gif](../image/docker%20healthcheck와%20depends_on%20이해하기/docker%20compose%20up%20-d.gif "docker compose up -d 실행")
+![docker compose up -d.gif](../image/docker%20healthcheck와%20depends_on%20이해하기/docker%20compose%20up%20-d.gif)*docker compose up -d 실행*
 
 > [!TIP]
 > Healthcheck가 depends_on에서만 쓰인다면 interval은 길게 하고 start_period와 start_interval을 설정하세요.
